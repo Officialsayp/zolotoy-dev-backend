@@ -84,7 +84,7 @@ git diff --check
 
 `check.sh` checks `gofmt` and then runs `go vet ./...`, `go build ./...`, and `go test ./...` in the Order module. Three unit tests currently cover available, unavailable, and technically failing product availability. DTO mapping, order totals, UUIDs, and domain transitions still require tests.
 
-GitHub Actions runs build, lint, test, and an informational `gosec -no-fail` security scan. The latter is **not** a blocking security gate.
+GitHub Actions runs four checks on pull requests targeting `main` and on pushes to `main`. Their exact check names are `build`, `lint`, `test`, and `security`. Use these job names (not workflow titles) when configuring required checks, with GitHub Actions as the trusted source. The `security` job runs `gosec -no-fail`: requiring the job to complete does **not** make its vulnerability findings a blocking security gate. Review the scan output separately.
 
 ### Roadmap
 
@@ -177,7 +177,7 @@ git diff --check
 
 `check.sh` проверяет `gofmt`, затем выполняет `go vet ./...`, `go build ./...` и `go test ./...` внутри модуля Order Service. Три unit-теста покрывают доступный товар, недоступный товар и техническую ошибку проверки доступности. DTO mapper, суммы, UUID и доменные переходы требуют дополнительного тестирования.
 
-GitHub Actions запускает build, lint, test и информационный security scan `gosec -no-fail`. Последний **не блокирует** merge.
+GitHub Actions запускает четыре проверки для pull requests в `main` и при push в `main`. Точные имена проверок: `build`, `lint`, `test` и `security`. При настройке обязательных проверок используй имена jobs (не названия workflows), указав GitHub Actions как доверенный источник. Job `security` выполняет `gosec -no-fail`: обязательное завершение этого job **не означает**, что найденные уязвимости блокируют merge. Результаты сканирования необходимо рассматривать отдельно.
 
 ### План развития
 
