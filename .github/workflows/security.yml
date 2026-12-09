@@ -29,9 +29,42 @@ jobs:
           go-version-file: services/order-service/go.mod
           cache: false
 
-      - name: Install gosec
-        run: go install github.com/securego/gosec/v2/cmd/gosec@latest
+      - name: Install reviewed gosec version
+        env:
+          GOBIN: ${{ runner.temp }}/security-tools
+          GOSUMDB: sum.golang.org
+        run: |
+          go install github.com/securego/gosec/v2/cmd/gosec@v2.30.0
+          "$GOBIN/gosec" -version
+          echo "$GOBIN" >> "$GITHUB_PATH"
 
-      - name: Security scan
+      - name: Verify high-severity gate rejects a synthetic finding
+        shell: bash
+        run: |
+          set -euo pipefail
+          fixture="$(mktemp -d)"
+          trap 'rm -rf "$fixture"' EXIT
+          cd "$fixture"
+          go mod init example.invalid/gosec-gate
+          cat > fixture.go <<'EOF'
+          package fixture
+          import "crypto/tls"
+          var UnsafeConfig = tls.Config{InsecureSkipVerify: true}
+          EOF
+          status=0
+          gosec -severity high ./... > scan.log 2>&1 || status=$?
+          cat scan.log
+          test "$status" -ne 0
+          grep -q 'G402' scan.log
+          grep -q 'Severity: HIGH' scan.log
+
+      # Preserve the educational service source. Existing G114 and G705
+      # medium findings need a separate source-level review before raising
+      # the blocking threshold to medium. Do not suppress either rule.
+      - name: Report all findings (advisory)
         working-directory: services/order-service
         run: gosec -no-fail ./...
+
+      - name: Block high-severity findings and scanner errors
+        working-directory: services/order-service
+        run: gosec -severity high ./...
