@@ -190,3 +190,15 @@ GitHub Actions запускает четыре проверки для pull requ
 - [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [Общий проект](https://github.com/Officialsayp/zolotoy-dev) · [Инфраструктура](https://github.com/Officialsayp/zolotoy-dev-infra)
 
 **Лицензия:** [MIT](LICENSE).
+
+## Documentation languages / Языки документации
+
+- [Architecture — English](docs/architecture.en.md) · [Русский](docs/architecture.md)
+- [Reorganization — English](docs/restructure.en.md) · [Русский](docs/restructure.md)
+- [Roadmap — English](docs/roadmap.en.md) · [Русский](docs/roadmap.md)
+- [Order Service — English](services/order-service/README.en.md) · [Русский](services/order-service/README.md)
+- [Pending review — English](pending-review/README.en.md) · [Русский](pending-review/README.md)
+- [Repository instructions — English](AGENTS.md) · [Русский](AGENTS.ru.md)
+- [Learning instructions — English](services/order-service/AGENTS.en.md) · [Русский](services/order-service/AGENTS.md)
+
+The original learning session journal and LESSONS are still Russian-only at this translation checkpoint. / Исторический журнал LESSONS и SESSION_STATE на данном этапе остаются только на русском.

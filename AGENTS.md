@@ -18,3 +18,7 @@ Go backend portfolio for the four-service console at zolotoy.dev.
   behavior changes; never claim a no-test-files result proves business correctness.
 - Commit titles use Conventional Commits in English. Push/merge/deploy only within
   explicit user authorization; inspect workflows before publishing.
+
+## Documentation languages
+
+Maintain English and Russian documentation pairs alongside original paths: `.en.md` for a Russian original, `.ru.md` for an English original. Keep commands, code, identifiers, dated history and learning state unchanged in translation. Original AGENTS.md and original .ai learning documents retain precedence. Update both languages together; never describe untranslated documents as complete.
