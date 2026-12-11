@@ -201,4 +201,7 @@ GitHub Actions запускает четыре проверки для pull requ
 - [Repository instructions — English](AGENTS.md) · [Русский](AGENTS.ru.md)
 - [Learning instructions — English](services/order-service/AGENTS.en.md) · [Русский](services/order-service/AGENTS.md)
 
-The original learning session journal and LESSONS are still Russian-only at this translation checkpoint. / Исторический журнал LESSONS и SESSION_STATE на данном этапе остаются только на русском.
+- [Learning session state — English](services/order-service/.ai/SESSION_STATE.en.md) · [Русский](services/order-service/.ai/SESSION_STATE.md)
+- [Learning journal — English](services/order-service/.ai/LESSONS.en.md) · [Русский](services/order-service/.ai/LESSONS.md)
+
+All original Markdown documents now have an English and Russian version. / Все исходные Markdown-документы доступны на английском и русском.
