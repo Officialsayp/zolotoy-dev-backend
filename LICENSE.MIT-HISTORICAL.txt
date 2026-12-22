@@ -1,3 +1,11 @@
+Historical MIT license notice
+
+The following MIT license covered the repository's previously published material,
+including the snapshot at commit c4dc97d604f6263b258252754351bf82e38e6f15.
+Previously granted rights remain in force for that material. The notice below
+is retained for attribution and historical accuracy. It does not license newly
+created original material after that snapshot.
+
 MIT License
 
 Copyright (c) 2026 StockFlow contributors
