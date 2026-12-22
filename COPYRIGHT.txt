@@ -11,7 +11,8 @@ hello@maxzolotoy.com before use and identify the material and intended use.
 
 This notice does not restrict ordinary use of the published websites,
 rights under applicable law or GitHub's Terms of Service, or rights already
-granted under other licenses. Third-party materials and dependencies remain
+granted under other licenses, including the historical MIT grant retained in
+LICENSE.MIT-HISTORICAL.txt. Third-party materials and dependencies remain
 subject to their respective terms.
 
 © 2026 Максим Золотой. Все права защищены.
@@ -28,5 +29,6 @@ subject to their respective terms.
 и укажите, какие материалы и как вы хотите использовать.
 
 Уведомление не ограничивает обычное использование опубликованных сайтов,
-права по закону и условиям GitHub, а также ранее предоставленные права.
+права по закону и условиям GitHub, а также ранее предоставленные права, включая MIT для ранее опубликованных
+материалов (LICENSE.MIT-HISTORICAL.txt).
 Для сторонних материалов и зависимостей действуют их собственные условия.
