@@ -3,7 +3,9 @@
 **Go Backend Engineering · Four-service architecture · Work in progress**
 
 [English](#english) · [Русский](#русский)  
-**Demo:** [zolotoy.dev](https://zolotoy.dev/) · **Frontend:** [zolotoy-dev-frontend](https://github.com/Officialsayp/zolotoy-dev-frontend)
+**Frontend demo (mock data):** [zolotoy.dev](https://zolotoy.dev/) · **Frontend:** [zolotoy-dev-frontend](https://github.com/Officialsayp/zolotoy-dev-frontend)
+
+[Review and reuse / Просмотр и использование](COPYRIGHT.txt)
 
 ---
 
@@ -92,11 +94,11 @@ Next: **`OrderRepository` interface → in-memory repository → POST Save → G
 
 ### Documentation and related repositories
 
-- [Order Service](services/order-service/README.md) · [Architecture](docs/architecture.md) · [Roadmap](docs/roadmap.md)
-- [Restructuring decisions](docs/restructure.md) · [Learning state](services/order-service/.ai/SESSION_STATE.md) · [Pending review](pending-review/README.md)
-- [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [System overview](https://github.com/Officialsayp/zolotoy-dev) · [Infrastructure](https://github.com/Officialsayp/zolotoy-dev-infra)
+- [Order Service](services/order-service/README.en.md) · [Architecture](docs/architecture.en.md) · [Roadmap](docs/roadmap.en.md)
+- [Restructuring decisions](docs/restructure.en.md) · [Learning state](services/order-service/.ai/SESSION_STATE.en.md) · [Pending review](pending-review/README.en.md)
+- [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [System architecture](https://zolotoy.dev/architecture/) · [Infrastructure](https://github.com/Officialsayp/zolotoy-dev-infra)
 
-**Rights:** Public inspection is permitted. Reuse of newly created original work requires permission: [COPYRIGHT.txt](COPYRIGHT.txt). Previously MIT-licensed material remains under its [historical MIT grant](LICENSE.MIT-HISTORICAL.txt).
+**Review and reuse.** You may inspect the code for hiring or technical assessment without asking. [MIT remains in effect](LICENSE.MIT-HISTORICAL.txt) for previously licensed material. [New original work](COPYRIGHT.txt) requires permission for reuse.
 
 ---
 
@@ -187,9 +189,9 @@ GitHub Actions запускает четыре проверки для pull requ
 
 - [Order Service](services/order-service/README.md) · [Архитектура](docs/architecture.md) · [План развития](docs/roadmap.md)
 - [Реструктуризация](docs/restructure.md) · [Учебная точка](services/order-service/.ai/SESSION_STATE.md) · [На рассмотрении](pending-review/README.md)
-- [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [Общий проект](https://github.com/Officialsayp/zolotoy-dev) · [Инфраструктура](https://github.com/Officialsayp/zolotoy-dev-infra)
+- [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [Архитектура системы](https://zolotoy.dev/ru/architecture/) · [Инфраструктура](https://github.com/Officialsayp/zolotoy-dev-infra)
 
-**Права:** Публичный просмотр разрешён. Использование новых оригинальных материалов требует согласия: [COPYRIGHT.txt](COPYRIGHT.txt). На ранее опубликованные по MIT материалы продолжает распространяться [историческая лицензия MIT](LICENSE.MIT-HISTORICAL.txt).
+**Просмотр и использование.** Изучать реализацию для оценки кандидата можно без согласования. Для ранее лицензированных материалов сохраняется [MIT](LICENSE.MIT-HISTORICAL.txt). Для повторного использования [новых авторских материалов](COPYRIGHT.txt) нужно разрешение.
 
 ## Documentation languages / Языки документации
 
