@@ -96,7 +96,7 @@ Next: **`OrderRepository` interface → in-memory repository → POST Save → G
 - [Restructuring decisions](docs/restructure.md) · [Learning state](services/order-service/.ai/SESSION_STATE.md) · [Pending review](pending-review/README.md)
 - [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [System overview](https://github.com/Officialsayp/zolotoy-dev) · [Infrastructure](https://github.com/Officialsayp/zolotoy-dev-infra)
 
-**License:** [MIT](LICENSE).
+**Rights:** [Reuse and permissions](COPYRIGHT.txt). Earlier MIT grants remain in effect.
 
 ---
 
@@ -189,7 +189,7 @@ GitHub Actions запускает четыре проверки для pull requ
 - [Реструктуризация](docs/restructure.md) · [Учебная точка](services/order-service/.ai/SESSION_STATE.md) · [На рассмотрении](pending-review/README.md)
 - [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [Общий проект](https://github.com/Officialsayp/zolotoy-dev) · [Инфраструктура](https://github.com/Officialsayp/zolotoy-dev-infra)
 
-**Лицензия:** [MIT](LICENSE).
+**Права:** [Условия использования](COPYRIGHT.txt). Ранее предоставленные права по MIT сохраняются.
 
 ## Documentation languages / Языки документации
 
