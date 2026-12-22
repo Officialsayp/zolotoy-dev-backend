@@ -96,7 +96,7 @@ Next: **`OrderRepository` interface → in-memory repository → POST Save → G
 - [Restructuring decisions](docs/restructure.md) · [Learning state](services/order-service/.ai/SESSION_STATE.md) · [Pending review](pending-review/README.md)
 - [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [System overview](https://github.com/Officialsayp/zolotoy-dev) · [Infrastructure](https://github.com/Officialsayp/zolotoy-dev-infra)
 
-**Rights:** [Reuse and permissions](COPYRIGHT.txt). Earlier MIT grants remain in effect.
+**Rights:** Public inspection is permitted. Reuse of newly created original work requires permission: [COPYRIGHT.txt](COPYRIGHT.txt). Previously MIT-licensed material remains under its [historical MIT grant](LICENSE.MIT-HISTORICAL.txt).
 
 ---
 
@@ -189,7 +189,7 @@ GitHub Actions запускает четыре проверки для pull requ
 - [Реструктуризация](docs/restructure.md) · [Учебная точка](services/order-service/.ai/SESSION_STATE.md) · [На рассмотрении](pending-review/README.md)
 - [Frontend](https://github.com/Officialsayp/zolotoy-dev-frontend) · [Общий проект](https://github.com/Officialsayp/zolotoy-dev) · [Инфраструктура](https://github.com/Officialsayp/zolotoy-dev-infra)
 
-**Права:** [Условия использования](COPYRIGHT.txt). Ранее предоставленные права по MIT сохраняются.
+**Права:** Публичный просмотр разрешён. Использование новых оригинальных материалов требует согласия: [COPYRIGHT.txt](COPYRIGHT.txt). На ранее опубликованные по MIT материалы продолжает распространяться [историческая лицензия MIT](LICENSE.MIT-HISTORICAL.txt).
 
 ## Documentation languages / Языки документации
 
